@@ -1,11 +1,29 @@
 All mods included are normally selected to solve a particular criteria and a nice to have. As such, I started collecting these mods into a list below with the background behind it's choice and any particular noteworthy points that I feel should be shared.
 
+## Quality of life
+
+For normal gameplay, we do enjoy a couple of nice changes to help remove that annoying grind in parts of the game.
+
+* [[FTB Ultimine]]
+* [[Carry on]]
+  * Because everybody wants to carry animals around with them.
+* [[Xaero's Minimap]]
+* [[Xaero's Worldmap]]
+* [[Mouse tweaks]]
+* [[The one probe]]
+* [[Just Enough Items]]
+* [[Just Enough Resources]]
+* [[Just Enough Professions]]
+* [[Extreme sound muffler]]
+
+These items are normally great for players when exploring and working as teams and greatly helps with planning builds in survival.
+
 ## Sleeping bags
 
 For carrying a sleeping back and resting anytime without needing to reset your respawn point on death.
 
-### Mod(s)
 * [[Comforts]]
+* _See Travellers backpack below_
 
 ## Backpacks
 
@@ -71,5 +89,10 @@ Further to biome additions, also included are the following mods
 
 * [[Repurposed structures]]
 * [[Yungs Better Desert Temples]]
-* [[Yungs Better Desert Temples]]
-* [[Yungs Better Desert Temples]]
+* [[Yungs Better Dungeons]]
+* [[Yungs Better Mineshafts]]
+* [[Yungs Better Nether Fortresses]]
+* [[Yungs Better Ocean Monuments]]
+* [[Yungs Better Strongholds]]
+* [[Yungs Bridges]]
+* [[Yungs Extras]]
